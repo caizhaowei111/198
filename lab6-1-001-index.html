@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>图书活动专区</title>
+    <link type="text/css" rel="stylesheet" href="lab6-1-001-index.css">
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="网站 Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">首页</a></li>
+                <li><a href="#">图书分类</a></li>
+                <li><a href="#hot">热门推荐</a></li>
+                <li><a href="#new">新书上市</a></li>
+                <li class="search-container">
+                    <input type="text" id="searchInput" placeholder="搜索书名/作者">
+                    <div class="search-result" id="searchResult"></div>
+                </li>
+                <li><i class="fa-solid fa-search icon-rotate" id="searchBtn"></i></li>
+                <li><i class="fa-solid fa-cart-shopping icon-rotate" id="cartIcon"></i></li>
+                <li><button id="login-btn">登录</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="left-sidebar">
+            <h2>图书分类专区</h2>
+            <ul>
+                <li><a href="#">传世文学宝典</a></li>
+                <li><a href="#">鸿篇历史巨著</a></li>
+                <li><a href="#">深邃哲学典籍</a></li>
+                <li><a href="#">前沿科技文献</a></li>
+                <li><a href="#">权威社科论著</a></li>
+                <li><a href="#">精妙艺术佳作</a></li>
+                <li><a href="#">神圣宗教经典</a></li>
+                <li><a href="#">趣味儿童读物</a></li>
+                <li><a href="#">实用生活指南</a></li>
+            </ul>
+            <div id="searchHistoryBox" style="margin-top:10px;color:#fff;"></div>
+        </aside>
+
+        <section class="middle-content">
+            <div class="book-display">
+                <div class="book-flip">
+                    <div class="book-front">
+                        <img src="img/book1.jpg" alt="图书1">
+                    </div>
+                    <div class="book-back">
+                        <h3>解忧杂货店</h3>
+                        <p class="price">¥32.8</p>
+                        <div class="star">★★★★★</div>
+                        <p class="intro">东野圭吾温情力作，小小信箱连通现实与梦想，治愈心灵。</p>
+                        <button class="addCart" data-name="解忧杂货店" style="margin-top:8px;padding:4px">加入购物车</button>
+                    </div>
+                </div>
+                <div class="book-flip">
+                    <div class="book-front">
+                        <img src="img/book2.jpg" alt="图书2">
+                    </div>
+                    <div class="book-back">
+                        <h3>平凡的世界</h3>
+                        <p class="price">¥45.0</p>
+                        <div class="star">★★★★☆</div>
+                        <p class="intro">描绘70年代社会变革，平凡人书写不凡人生。</p>
+                        <button class="addCart" data-name="平凡的世界" style="margin-top:8px;padding:4px">加入购物车</button>
+                    </div>
+                </div>
+                <div class="book-flip">
+                    <div class="book-front">
+                        <img src="img/book3.jpg" alt="图书3">
+                    </div>
+                    <div class="book-back">
+                        <h3>云边有个小卖部</h3>
+                        <p class="price">¥28.5</p>
+                        <div class="star">★★★★★</div>
+                        <p class="intro">烟火日常治愈每一颗疲惫心灵。</p>
+                        <button class="addCart" data-name="云边有个小卖部" style="margin-top:8px;padding:4px">加入购物车</button>
+                    </div>
+                </div>
+                <div class="book-flip">
+                    <div class="book-front">
+                        <img src="img/book4.jpg" alt="图书4">
+                    </div>
+                    <div class="book-back">
+                        <h3>草房子</h3>
+                        <p class="price">¥22.0</p>
+                        <div class="star">★★★★☆</div>
+                        <p class="intro">纯真童年，纸墨间最美的诗意。</p>
+                        <button class="addCart" data-name="草房子" style="margin-top:8px;padding:4px">加入购物车</button>
+                    </div>
+                </div>
+            </div>
+
+            <h2 id="hot">热门推荐</h2>
+            <div class="circle-3d-wrap">
+                <div class="circle-3d-box">
+                    <div class="circle-book"><img src="img/hot1.jpg"></div>
+                    <div class="circle-book"><img src="img/hot2.jpg"></div>
+                    <div class="circle-book"><img src="img/hot3.jpg"></div>
+                    <div class="circle-book"><img src="img/hot4.jpg"></div>
+                    <div class="circle-book"><img src="img/hot5.jpg"></div>
+                    <div class="circle-book"><img src="img/hot6.jpg"></div>
+                </div>
+            </div>
+
+            <h2 id="new">新书上市</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>书名</th>
+                        <th>作者</th>
+                        <th>出版日期</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>《我要从南走到北》</td>
+                        <td>徐则臣</td>
+                        <td>2026-01-01</td>
+                    </tr>
+                    <tr>
+                        <td>《风中有只渡渡鸟》</td>
+                        <td>毕晓南</td>
+                        <td>2026-04-30</td>
+                    </tr>
+                    <tr>
+                        <td>《暗河》</td>
+                        <td>苏菲.索玛</td>
+                        <td>2026-03-20</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item"><img src="img/t1.jpg" alt=""></div>
+                    <div class="carousel-item"><img src="img/t2.jpg" alt=""></div>
+                    <div class="carousel-item"><img src="img/t3.jpg" alt=""></div>
+                    <div class="carousel-item"><img src="img/t4.jpg" alt=""></div>
+                    <div class="carousel-item"><img src="img/t5.jpg" alt=""></div>
+                    <div class="carousel-item"><img src="img/t6.jpg" alt=""></div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="right-sidebar">
+            <h2>促销信息</h2>
+            <p>全场图书 8 折优惠！</p>
+        </aside>
+    </main>
+
+    <footer class="page-footer">
+        <div class="footer-icon">
+            <i class="fa-brands fa-weixin"></i>
+            <i class="fa-brands fa-weibo"></i>
+            <i class="fa-brands fa-qq"></i>
+        </div>
+        <p class="footer-copy">©2026 图书活动专区 春韵版权所有</p>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="tab">
+                <button class="tablinks active" onclick="openTab(event, 'login')">登录</button>
+                <button class="tablinks" onclick="openTab(event, 'register')">注册</button>
+            </div>
+            <div id="login" class="tabcontent" style="display: block;">
+                <div class="form">
+                    <input type="text" id="login-username" name="user" placeholder="手机号/昵称/邮箱" required>
+                    <input type="password" id="login-password" name="pass" placeholder="密码" required>
+                </div>
+                <p class="agree">登录即同意<a href="#">用户协议、隐私政策</a></p>
+                <div class="but">
+                    <input type="submit" id="login-submit" value="登录">
+                </div>
+                <ul class="register">
+                    <li><a href="#" onclick="openTab(event, 'register')">立即注册</a></li>
+                    <li><a href="#">忘记密码</a></li>
+                </ul>
+            </div>
+            <div id="register" class="tabcontent">
+                <div class="form">
+                    <input type="text" id="reg-username" name="user" placeholder="用户名" required>
+                    <input type="email" id="reg-email" name="email" placeholder="邮箱" required>
+                    <input type="password" id="reg-password" name="pass" placeholder="密码" required>
+                    <input type="password" id="reg-confirm" name="confirm" placeholder="确认密码" required>
+                    <div id="pwdLevel" style="margin-top:5px;"></div>
+                </div>
+                <div class="but">
+                    <input type="submit" id="register-submit" value="注册">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-cart">&times;</span>
+            <h3>我的购物车</h3>
+            <div id="cart-list"></div>
+            <div id="cart-total"></div>
+        </div>
+    </div>
+
+    <script src="lab6-1-001-index.js"></script>
+</body>
+
+</html>
